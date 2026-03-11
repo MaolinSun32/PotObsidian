@@ -1,0 +1,18 @@
+{
+  "id": "plugin.com.pot-app.obsidian-vocab",
+  "plugin_type": "collection",
+  "icon": "icon.svg",
+  "display": "Obsidian Vocab",
+  "description": "将翻译结果以 Flashcard 格式保存到 Obsidian 生词本，在插件设置中直接填写目标文件路径",
+  "author": "Sun Maolin",
+  "homepage": "https://github.com/MaolinSun32/pot-app-obsidian-vocab",
+  "needs": [
+    {
+      "config_key": "file_path",
+      "display": "Obsidian 文件绝对路径",
+      "placeholder": "D:\\Vault-4\\Notes\\English-flashcards.md",
+      "default": "",
+      "required": true
+    }
+  ]
+}
