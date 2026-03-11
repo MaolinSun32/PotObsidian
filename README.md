@@ -1,4 +1,4 @@
-# Obsidian Vocab
+# PotObsidian
 
 Pot-App 生词本插件，将翻译结果以 Flashcard 格式追加到 Obsidian 的 Markdown 文件中，兼容 [Obsidian Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) 插件。
 
@@ -23,7 +23,7 @@ n. 苹果
 
 ## 安装
 
-1. 下载 [Release](https://github.com/MaolinSun32/pot-app-obsidian-vocab/releases) 中的 `.potext` 文件
+1. 下载 [Release](https://github.com/MaolinSun32/PotObsidian/releases) 中的 `.potext` 文件
 2. 打开 Pot-App 设置 → 服务设置 → 生词本
 3. 点击「添加外部插件」，导入 `.potext` 文件
 

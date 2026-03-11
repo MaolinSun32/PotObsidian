@@ -1,11 +1,11 @@
 {
-  "id": "plugin.com.pot-app.obsidian-vocab",
+  "id": "plugin.com.pot-app.potobsidian",
   "plugin_type": "collection",
   "icon": "icon.svg",
-  "display": "Obsidian Vocab",
+  "display": "PotObsidian",
   "description": "将翻译结果以 Flashcard 格式保存到 Obsidian 生词本，在插件设置中直接填写目标文件路径",
   "author": "Sun Maolin",
-  "homepage": "https://github.com/MaolinSun32/pot-app-obsidian-vocab",
+  "homepage": "https://github.com/MaolinSun32/PotObsidian",
   "needs": [
     {
       "key": "file_path",
