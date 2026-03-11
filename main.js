@@ -73,10 +73,10 @@ async function appendFileUnix(filePath, content, run) {
  * @param {object}        options - { utils: { run, osType }, config: { file_path } }
  */
 async function collection(source, target, options = {}) {
-    const { utils, config } = options;
+    const { utils } = options;
     const { run, osType } = utils;
 
-    const filePath = config?.file_path?.trim();
+    const filePath = (options.config?.file_path ?? '').trim();
     if (!filePath) {
         throw new Error(
             '请先在 Pot-App 的插件设置中填写 Obsidian 文件绝对路径\n' +

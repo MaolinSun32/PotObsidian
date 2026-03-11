@@ -8,7 +8,7 @@
   "homepage": "https://github.com/MaolinSun32/pot-app-obsidian-vocab",
   "needs": [
     {
-      "config_key": "file_path",
+      "key": "file_path",
       "display": "Obsidian 文件绝对路径",
       "placeholder": "D:\\Vault-4\\Notes\\English-flashcards.md",
       "default": "",
